@@ -1,0 +1,1 @@
+{"name": "Amorcitos", "short_name": "Amorcitos", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#050208", "theme_color": "#050208", "icons": [{"src": "icono.png", "sizes": "180x180", "type": "image/png"}]}
